@@ -1,0 +1,61 @@
+body {
+  background-color: #fcfcec;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1,
+h2 {
+  color: #744823;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+}
+
+#content {
+  padding: 0 10rem;
+}
+
+#content.image {
+  text-align: center;
+}
+
+#content p {
+  margin: 0.25rem 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+img {
+  max-width: 50vw;
+  min-width: 500px;
+}
+
+header nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+button {
+  padding: .5rem 1rem;
+  background-color: #fcfcec;
+  border: #744823 solid 2px;
+  border-radius: 5px;
+  color: #744823;
+  font-weight: 600;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: #7447232c;
+}
+
+button.selected {
+  background-color: #7447232c;
+}
